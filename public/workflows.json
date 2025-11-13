@@ -1,0 +1,59 @@
+{
+  "workflows": [
+    {
+      "id": "1",
+      "title": "Google Map Lead Generation",
+      "description": "Generate leads using Google Maps by extracting business information and automating outreach.",
+      "image": "/images/google-maps-lead-generation.png",
+      "tags": ["automation", "marketing", "google-maps", "lead-generation"],
+      "category": "Marketing",
+      "complexity": "complex",
+      "runs": 1250,
+      "successRate": 98.5,
+      "avgExecutionTime": 45,
+      "lastRun": "2024-11-01",
+      "n8nVersion": "1.116.2",
+      "nodeCount": 20,
+      "connections": 15,
+      "createdAt": "2025-09-15",
+      "updatedAt": "2025-10-01"
+    },
+    {
+      "id": "2",
+      "title": "AI Receptionsist for Appointment Scheduling",
+      "description": "Automatically schedule and manage appointments using AI-driven insights and calendar integrations.",
+      "image": "/images/ai-receptionist-workflow.png",
+      "tags": ["ai", "automation", "scheduling", "appointments"],
+      "category": "Marketing",
+      "complexity": "medium",
+      "runs": 3420,
+      "successRate": 99.2,
+      "avgExecutionTime": 15,
+      "lastRun": "2024-11-01",
+      "n8nVersion": "1.116.2",
+      "nodeCount": 8,
+      "connections": 6,
+      "createdAt": "2024-08-20",
+      "updatedAt": "2024-10-28"
+    },
+    {
+      "id": "3",
+      "title": "Knowledgebase Telegram Bot",
+      "description": "Real-time synchronization of knowledgebase articles across multiple platforms with automatic updates and reporting.",
+      "image": "/images/knowledgebase-telegram-bot.png",
+      "tags": ["ai", "chatbot", "telegram", "knowledgebase"],
+      "category": "AI & Chatbots",
+      "complexity": "simple",
+      "runs": 890,
+      "successRate": 96.8,
+      "avgExecutionTime": 120,
+      "lastRun": "2024-10-31",
+      "n8nVersion": "1.116.2",
+      "nodeCount": 18,
+      "connections": 14,
+      "createdAt": "2024-07-10",
+      "updatedAt": "2024-10-31"
+    }
+    
+  ]
+}
